@@ -57,6 +57,9 @@ import Tranning from "./components/common/Training";
 import CommingSoon from "./components/common/CommingSoon";
 import Header from "./components/Header";
 
+import CreateFund from "./pages/CreateFund";
+import FundList from "./pages/FundList";
+
 function App() {
   return (
     <div className="App">
@@ -220,6 +223,12 @@ function App() {
         </Route>
         <Route>
           <NotFound />
+        </Route>
+        <Route exact path="/fund-list">  {/*Add this Fund list Route*/}
+          <FundList/>
+        </Route>
+        <Route exact path="/create-fund"> {/*Add this create fund Route*/}
+           <CreateFund />
         </Route>
       </Switch>
     </div>
